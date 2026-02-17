@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Omnia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="app-root">
+        <div id="notification-container"></div>
+        <!-- Hub Screen -->
+        <div id="hub-screen" class="screen active">
+            <header class="hub-header">
+                <div style="display:flex; justify-content:space-between; align-items:center; width:100%;">
+                    <div>
+                        <h1>Omnia</h1>
+                        <p>Eğlence, Zeka ve Ötesi.</p>
+                    </div>
+                    <div style="font-size:0.8rem; background:rgba(255,255,255,0.1); padding:5px 10px; border-radius:15px;"
+                        id="clock">00:00</div>
+                </div>
+            </header>
+
+            <!-- Navigation Tabs -->
+            <div class="nav-tabs">
+                <div class="tab active" onclick="filterApps('all', this)">Tümü</div>
+                <div class="tab" onclick="filterApps('game', this)">Oyunlar</div>
+                <div class="tab" onclick="filterApps('brain', this)">Zeka</div>
+                <div class="tab" onclick="filterApps('tool', this)">Araçlar</div>
+            </div>
+
+            <!-- App Grid (Populated by JS) -->
+            <div class="app-grid" id="app-grid"></div>
+        </div>
+
+        <!-- Game/App Screen -->
+        <div id="game-screen" class="screen">
+            <header class="game-header">
+                <button class="back-btn" onclick="closeGame()"><i class="fas fa-arrow-left"></i></button>
+                <h2 id="game-title">Uygulama</h2>
+                <div style="width: 40px;"></div>
+            </header>
+
+            <div id="game-content" class="game-content">
+                <div id="active-game-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

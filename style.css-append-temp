@@ -1,0 +1,64 @@
+
+/* --- Vampir Köylü Styles --- */
+.vampire-setup, .vampire-game phase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.role-card {
+    background: linear-gradient(135deg, #2c3e50, #000000);
+    border: 2px solid #c0392b;
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem 0;
+    box-shadow: 0 0 20px rgba(192, 57, 43, 0.4);
+}
+
+.role-card h3 {
+    font-size: 2rem;
+    color: #e74c3c;
+    margin-bottom: 1rem;
+}
+
+.role-card p {
+    font-size: 1rem;
+    color: #ecf0f1;
+}
+
+.role-hidden {
+    background: linear-gradient(135deg, #1a1a1a, #333);
+    border-color: #555;
+    box-shadow: none;
+}
+
+.role-hidden h3, .role-hidden p {
+    display: none;
+}
+
+.role-hidden::after {
+    content: '?';
+    font-size: 4rem;
+    color: #555;
+}
+
+.night-mode {
+    background-color: #0c0c14;
+    color: #a29bfe;
+}
+
+.day-mode {
+    background-color: #f1c40f;
+    color: #2c3e50;
+    padding: 1rem;
+    border-radius: 8px;
+}
